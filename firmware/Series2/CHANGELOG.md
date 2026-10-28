@@ -1,6 +1,11 @@
 # ChangeLog
 AlcoMeasure copyright 2026 All-Systems Electronics PTY LTD
 
+## [1.3065] - 2026-10-28
+### Fixed
+- Issue with IMX not using the same encryption options as the K60.
+- Fixed email task memory issue 
+
 ## [1.3064] - 2026-09-07
 ### Added
 - recovery mechanism for the camera I2C bus.
